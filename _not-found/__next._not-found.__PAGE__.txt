@@ -1,24 +1,38 @@
-2:"$Sreact.fragment"
-3:"/protein/_next/static/chunks/35kysvig20aft.js"
-4:I[39756,["$3"],"default"]
-5:I[37457,["$3"],"default"]
-a:I[97367,["$3"],"OutletBoundary"]
-b:"$Sreact.suspense"
-e:"ViewportBoundary"
-f:I[97367,["$3"],"$e"]
-10:"MetadataBoundary"
-11:I[97367,["$3"],"$10"]
-12:I[27201,["$3"],"IconMark"]
-7:X
-7:C
-8:X
-9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],null,["$","$La",null,{"children":["$","$b",null,{"name":"Next.MetadataOutlet","children":"$@c"}]}]]}],"p":"$@d","v":null,"s":"$8"}}]]
-1:[["children",{"s":"/_not-found","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$Lf",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L11",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Nuvra | Complete nutrition, simplified."}],["$","meta","1",{"name":"description","content":"Doctor-founded, dietitian-formulated complete meals and protein shakes. Low GI, halal and made in Malaysia."}],["$","link","2",{"rel":"icon","href":"/protein/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L12","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@13","v":null,"s":"$8"}},"u":"$@14","b":"1gRYryPRxHSaC6LW5MZvc"}
-c:null
-14:true
-8:300
-8:C
-6:"$undefined"
-13:"$undefined"
+1:"$Sreact.fragment"
+2:"/protein/_next/static/chunks/00978-pi8wd1m.js"
+3:I[77142,["$2"],"CartProvider"]
+4:I[70119,["$2"],"default"]
+5:I[39756,["$2"],"default"]
+6:I[37457,["$2"],"default"]
+7:I[45390,["$2"],"default"]
+8:I[22016,["$2"],""]
+:HL["/protein/_next/static/chunks/175w5jxrxgmra.css","style"]
+e:X
+12:X
+12:C
+13:[["children",{"s":"__PAGE__","h":160,"d":{"r":"$L14","p":"$@15","v":null,"s":"$e"}}]]
+f:[["children",{"s":"/_not-found","h":96,"d":{"r":"$L10","p":"$@11","v":"$12","s":"$e"},"c":"$Q13"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/protein/_next/static/chunks/175w5jxrxgmra.css","precedence":"next"}],["$","script","script-0",{"src":"/protein/_next/static/chunks/00978-pi8wd1m.js","async":true}]],["$","html",null,{"lang":"en-MY","className":"ec5Qua_variable Rk4gHa_variable","children":["$","body",null,{"className":"font-sans antialiased","children":["$","$L3",null,{"children":[["$","$L4",null,{}],["$","main",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}],["$","footer",null,{"className":"bg-ink text-white","children":[["$","div",null,{"className":"relative overflow-hidden","children":["$","div",null,{"className":"relative mx-auto grid max-w-7xl gap-12 px-5 py-16 md:grid-cols-[1.4fr_1fr_1fr_1fr]","children":[["$","div",null,{"children":[["$","span",null,{"className":"font-display text-2xl text-4xl","children":["Nuvra",["$","span",null,{"className":"dot","children":"."}]]}],["$","p",null,{"className":"mt-4 max-w-sm text-white/70","children":"Complete nutrition, simplified. Doctor-founded, dietitian-formulated, made in Malaysia."}],["$","div",null,{"className":"mt-6","children":["$","$L7",null,{"dark":true}]}]]}],[["$","div","Shop",{"children":[["$","h3",null,{"className":"mb-4 text-sm font-bold uppercase tracking-wider text-white/50","children":"Shop"}],["$","ul",null,{"className":"space-y-2","children":[["$","li","/products/complete-meal/",{"children":["$","$L8",null,{"href":"/products/complete-meal/","className":"hover:text-orange","children":"Complete Meal"}]}],["$","li","/products/protein-shake-rtd/",{"children":["$","$L8",null,{"href":"/products/protein-shake-rtd/","className":"hover:text-orange","children":"Protein Shake RTD"}]}],["$","li","/products/protein-shake-on-the-go/",{"children":["$","$L8",null,{"href":"/products/protein-shake-on-the-go/","className":"hover:text-orange","children":"Protein On-the-Go"}]}],["$","li","/steady/",{"children":["$","$L8",null,{"href":"/steady/","className":"hover:text-orange","children":"Nuvra Steady"}]}]]}]]}],["$","div","Learn",{"children":[["$","h3",null,{"className":"mb-4 text-sm font-bold uppercase tracking-wider text-white/50","children":"Learn"}],["$","ul",null,{"className":"space-y-2","children":[["$","li","/why-nuvra/",{"children":["$","$L8",null,{"href":"/why-nuvra/","className":"hover:text-orange","children":"Why Nuvra"}]}],["$","li","/nutrition/",{"children":["$","$L8",null,{"href":"/nutrition/","className":"hover:text-orange","children":"Nutrition"}]}],["$","li","/our-story/",{"children":["$","$L8",null,{"href":"/our-story/","className":"hover:text-orange","children":"Our Story"}]}]]}]]}],["$","div","Help",{"children":[["$","h3",null,{"className":"mb-4 text-sm font-bold uppercase tracking-wider text-white/50","children":"Help"}],["$","ul",null,{"className":"space-y-2","children":[["$","li","/faq/",{"children":["$","$L8",null,{"href":"/faq/","className":"hover:text-orange","children":"FAQ"}]}],["$","li","/faq/#delivery",{"children":["$","$L8",null,{"href":"/faq/#delivery","className":"hover:text-orange","children":"Delivery & returns"}]}],["$","li","/faq/#contact",{"children":["$","$L8",null,{"href":"/faq/#contact","className":"hover:text-orange","children":"Contact us"}]}]]}]]}]]]}]}],["$","div",null,{"className":"border-t border-white/10","children":[["$","div",null,{"className":"mx-auto flex max-w-7xl flex-col justify-between gap-2 px-5 py-6 text-xs text-white/50 md:flex-row","children":["$L9","$La"]}],"$Lb"]}]]}],"$Lc"]}]}]}]]}],"p":"$@d","v":null,"s":"$e"},"c":"$Qf"},"h":{"r":"$L16","p":"$@17","v":null,"s":"$e"}},"u":"$@18","b":"4GNiM0IHsCskXd8yH1BL7"}
+19:I[28587,["$2"],"default"]
+1a:I[97367,["$2"],"OutletBoundary"]
+1b:"$Sreact.suspense"
+1d:"ViewportBoundary"
+1e:I[97367,["$2"],"$1d"]
+1f:"MetadataBoundary"
+20:I[97367,["$2"],"$1f"]
+21:I[27201,["$2"],"IconMark"]
+9:["$","p",null,{"children":"© 2026 Nuvra. All rights reserved. [Company name & SSM no. placeholder]"}]
+a:["$","p",null,{"children":"Nuvra products are food, not medicine. Speak to your doctor before changing your diet if you have a medical condition."}]
+b:["$","p",null,{"className":"mx-auto max-w-7xl px-5 pb-6 text-[11px] text-white/35","children":"Lifestyle photos: Pexels (Pexels License). Social posts shown are samples."}]
+c:["$","$L19",null,{}]
+10:["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}]
+14:["$","$1","c",{"children":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:props:children:props:children:1:props:children:props:notFound:0:1:props:style","children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":"$0:t:t:d:r:props:children:1:props:children:props:children:props:children:1:props:children:props:notFound:0:1:props:children:props:children:1:props:style","children":404}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:props:children:props:children:1:props:children:props:notFound:0:1:props:children:props:children:2:props:style","children":["$","h2",null,{"style":"$0:t:t:d:r:props:children:1:props:children:props:children:props:children:1:props:children:props:notFound:0:1:props:children:props:children:2:props:children:props:style","children":"This page could not be found."}]}]]}]}]],null,["$","$L1a",null,{"children":["$","$1b",null,{"name":"Next.MetadataOutlet","children":"$@1c"}]}]]}]
+16:["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Nuvra | Complete nutrition, simplified."}],["$","meta","1",{"name":"description","content":"Doctor-founded, dietitian-formulated complete meals and protein shakes. Low GI, halal and made in Malaysia."}],["$","link","2",{"rel":"icon","href":"/protein/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L21","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+1c:null
+18:true
+e:300
+e:C
+11:"$undefined"
+17:"$undefined"
+15:"$undefined"
 d:"$undefined"
