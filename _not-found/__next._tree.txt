@@ -1,6 +1,4 @@
-:HL["/protein/_next/static/chunks/28shaz71t10hl.css","style"]
-:HL["/protein/img/leaf-wall.jpg","image"]
-:HL["/protein/img/leaf-wall-m.jpg","image"]
+:HL["/protein/_next/static/chunks/27a1m1w114un5.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
-0:{"b":"MrPVrfNn947gE4LPtdt7r","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"hcpL9iHSVKAkESWRpuZ0a","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
