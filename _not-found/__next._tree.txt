@@ -1,4 +1,4 @@
-:HL["/protein/_next/static/chunks/2v3sw16lzgpf1.css","style"]
+:HL["/protein/_next/static/chunks/1bdirsh-jrtpi.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
-0:{"b":"mb1RShwiUH-VrC_3NNwBt","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"S-In3tkaiM7NluaI1FVMG","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
