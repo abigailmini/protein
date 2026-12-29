@@ -3,4 +3,4 @@
 :HL["/protein/_next/static/media/749d58423dfa708b-s.p.3s-w-03li039u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"nutrition","h":64,"c":"$Q2"}]]
-0:{"b":"_zJheIqf6AVRGBbXP_bi-","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"ZraXtVxwLiAUSl1d6Uur2","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
