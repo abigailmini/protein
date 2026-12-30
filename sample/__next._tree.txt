@@ -1,4 +1,4 @@
-:HL["/protein/_next/static/chunks/0a3nat6fp_nll.css","style"]
+:HL["/protein/_next/static/chunks/2bq6_4_uqtske.css","style"]
 :HL["/protein/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/protein/_next/static/media/749d58423dfa708b-s.p.3s-w-03li039u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/protein/img/leaf-wall.jpg","image"]
@@ -7,4 +7,4 @@
 :HL["/protein/img/packs/otg-taro.png","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"sample","h":64,"c":"$Q2"}]]
-0:{"b":"ZraXtVxwLiAUSl1d6Uur2","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"DvhBocCT9miXfDRDTaKTV","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
